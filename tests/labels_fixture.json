@@ -1,0 +1,5 @@
+{"source": "Invented drugs for tests only", "downloaded": "2026-01-01", "labels": [
+{"drug": "examplol", "aliases": ["exabrand"], "brand_name": "Exabrand", "manufacturer": "Test", "product_type": "TEST", "set_id": "a", "effective_date": "2026-01-01", "url": "https://example.com/a",
+ "sections": {"Boxed warning": "Examplol may cause imaginary fainting.", "Indications and usage": "Examplol is indicated for pretend headaches in adults.", "Dosage and administration": "Take 2.5 mg once daily. The maximum dose is 10 mg.", "Adverse reactions": "The most common reactions were dizziness and sneezing.", "Drug interactions": "Testarin raises examplol levels.", "Storage and handling": "Store below 25 degrees."}},
+{"drug": "testarin", "aliases": [], "brand_name": "Testarin", "manufacturer": "Test", "product_type": "TEST", "set_id": "b", "effective_date": "2026-01-01", "url": "https://example.com/b",
+ "sections": {"Indications and usage": "Testarin is indicated for pretend coughs.", "Adverse reactions": "Nausea was reported.", "Drug interactions": "Avoid examplol with testarin."}}]}

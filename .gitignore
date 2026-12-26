@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+catboost_info/
+.env
+.streamlit/secrets.toml

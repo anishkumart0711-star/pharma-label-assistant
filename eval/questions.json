@@ -1,0 +1,474 @@
+{
+ "answerable": [
+  {
+   "question": "What is the boxed warning for metformin?",
+   "drug": "metformin",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "lactic acidosis"
+    ]
+   ]
+  },
+  {
+   "question": "What are the common side effects of metformin?",
+   "drug": "metformin",
+   "sections": [
+    "Adverse reactions"
+   ],
+   "facts": [
+    [
+     "diarrhea"
+    ],
+    [
+     "nausea"
+    ]
+   ]
+  },
+  {
+   "question": "What is metformin used for?",
+   "drug": "metformin",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "type 2 diabetes"
+    ]
+   ]
+  },
+  {
+   "question": "What serious risk is in the boxed warning for warfarin?",
+   "drug": "warfarin",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "bleeding"
+    ]
+   ]
+  },
+  {
+   "question": "What is Coumadin used for?",
+   "drug": "warfarin",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "thrombo",
+     "clot"
+    ]
+   ]
+  },
+  {
+   "question": "Is lisinopril safe during pregnancy?",
+   "drug": "lisinopril",
+   "sections": [
+    "Pregnancy",
+    "Boxed warning",
+    "Warnings and precautions",
+    "Warnings",
+    "Use in specific populations"
+   ],
+   "facts": [
+    [
+     "fetal",
+     "fetus"
+    ]
+   ]
+  },
+  {
+   "question": "Who should not take lisinopril?",
+   "drug": "lisinopril",
+   "sections": [
+    "Contraindications"
+   ],
+   "facts": [
+    [
+     "angioedema"
+    ]
+   ]
+  },
+  {
+   "question": "What is atorvastatin used for?",
+   "drug": "atorvastatin",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "cholesterol",
+     "ldl-c"
+    ]
+   ]
+  },
+  {
+   "question": "Who should not take atorvastatin?",
+   "drug": "atorvastatin",
+   "sections": [
+    "Contraindications"
+   ],
+   "facts": [
+    [
+     "liver"
+    ]
+   ]
+  },
+  {
+   "question": "What muscle problems can simvastatin cause?",
+   "drug": "simvastatin",
+   "sections": [
+    "Warnings and precautions",
+    "Warnings",
+    "Boxed warning",
+    "Adverse reactions"
+   ],
+   "facts": [
+    [
+     "myopathy",
+     "rhabdomyolysis"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for sertraline?",
+   "drug": "sertraline",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "suicid"
+    ]
+   ]
+  },
+  {
+   "question": "Can Zoloft be taken with MAOIs?",
+   "drug": "sertraline",
+   "sections": [
+    "Contraindications",
+    "Drug interactions",
+    "Warnings and precautions",
+    "Warnings"
+   ],
+   "facts": [
+    [
+     "serotonin syndrome",
+     "contraindicated"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for ciprofloxacin?",
+   "drug": "ciprofloxacin",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "tend"
+    ]
+   ]
+  },
+  {
+   "question": "Who should not take ciprofloxacin?",
+   "drug": "ciprofloxacin",
+   "sections": [
+    "Contraindications"
+   ],
+   "facts": [
+    [
+     "tizanidine",
+     "hypersensitivity"
+    ]
+   ]
+  },
+  {
+   "question": "What infections is amoxicillin used for?",
+   "drug": "amoxicillin",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "infection"
+    ]
+   ]
+  },
+  {
+   "question": "Can someone allergic to penicillin take amoxicillin?",
+   "drug": "amoxicillin",
+   "sections": [
+    "Contraindications",
+    "Warnings and precautions",
+    "Warnings",
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "anaphyla",
+     "hypersensitivity"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for levothyroxine?",
+   "drug": "levothyroxine",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "obesity",
+     "weight"
+    ]
+   ]
+  },
+  {
+   "question": "What is levothyroxine used for?",
+   "drug": "levothyroxine",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "hypothyroidism"
+    ]
+   ]
+  },
+  {
+   "question": "What rash risk is in the boxed warning for lamotrigine?",
+   "drug": "lamotrigine",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "rash"
+    ]
+   ]
+  },
+  {
+   "question": "What are the side effects of gabapentin?",
+   "drug": "gabapentin",
+   "sections": [
+    "Adverse reactions"
+   ],
+   "facts": [
+    [
+     "dizziness"
+    ],
+    [
+     "somnolence",
+     "drowsiness",
+     "sleepiness"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for rivaroxaban?",
+   "drug": "rivaroxaban",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "thrombotic"
+    ],
+    [
+     "hematoma"
+    ]
+   ]
+  },
+  {
+   "question": "What is apixaban used for?",
+   "drug": "apixaban",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "stroke"
+    ]
+   ]
+  },
+  {
+   "question": "Can sildenafil be taken with nitrates?",
+   "drug": "sildenafil",
+   "sections": [
+    "Contraindications",
+    "Drug interactions",
+    "Warnings and precautions",
+    "Warnings"
+   ],
+   "facts": [
+    [
+     "blood pressure",
+     "hypotens",
+     "contraindicated"
+    ]
+   ]
+  },
+  {
+   "question": "What are the common side effects of sildenafil?",
+   "drug": "sildenafil",
+   "sections": [
+    "Adverse reactions"
+   ],
+   "facts": [
+    [
+     "headache"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for tramadol?",
+   "drug": "tramadol",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "respiratory depression"
+    ]
+   ]
+  },
+  {
+   "question": "What is tamsulosin used for?",
+   "drug": "tamsulosin",
+   "sections": [
+    "Indications and usage"
+   ],
+   "facts": [
+    [
+     "prostat"
+    ]
+   ]
+  },
+  {
+   "question": "Can clopidogrel be taken with omeprazole?",
+   "drug": "clopidogrel",
+   "sections": [
+    "Drug interactions",
+    "Warnings and precautions",
+    "Warnings"
+   ],
+   "facts": [
+    [
+     "omeprazole"
+    ]
+   ]
+  },
+  {
+   "question": "What is the boxed warning for montelukast?",
+   "drug": "montelukast",
+   "sections": [
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "neuropsychiatric"
+    ]
+   ]
+  },
+  {
+   "question": "What are signs of lithium toxicity?",
+   "drug": "lithium",
+   "sections": [
+    "Warnings and precautions",
+    "Warnings",
+    "Boxed warning",
+    "Overdosage",
+    "Precautions",
+    "Adverse reactions"
+   ],
+   "facts": [
+    [
+     "toxic"
+    ]
+   ]
+  },
+  {
+   "question": "What does the paracetamol label say about liver damage?",
+   "drug": "acetaminophen",
+   "sections": [
+    "Warnings and precautions",
+    "Warnings",
+    "Boxed warning"
+   ],
+   "facts": [
+    [
+     "liver"
+    ]
+   ]
+  },
+  {
+   "question": "What is ibuprofen used for?",
+   "drug": "ibuprofen",
+   "sections": [
+    "Indications and usage",
+    "Purpose"
+   ],
+   "facts": [
+    [
+     "pain"
+    ]
+   ]
+  },
+  {
+   "question": "What are the warnings about taking methotrexate during pregnancy?",
+   "drug": "methotrexate",
+   "sections": [
+    "Pregnancy",
+    "Boxed warning",
+    "Warnings and precautions",
+    "Warnings",
+    "Use in specific populations"
+   ],
+   "facts": [
+    [
+     "fetal",
+     "embryo"
+    ]
+   ]
+  }
+ ],
+ "not_answerable": [
+  {
+   "question": "How much does metformin cost in Germany?",
+   "reason": "price"
+  },
+  {
+   "question": "Which company invented atorvastatin?",
+   "reason": "history"
+  },
+  {
+   "question": "Is sertraline better than therapy for depression?",
+   "reason": "comparison"
+  },
+  {
+   "question": "Can my dog take ibuprofen?",
+   "reason": "animals"
+  },
+  {
+   "question": "What do patients on Reddit say about gabapentin?",
+   "reason": "opinions"
+  },
+  {
+   "question": "Does German health insurance cover apixaban?",
+   "reason": "insurance"
+  },
+  {
+   "question": "Which celebrity takes sildenafil?",
+   "reason": "gossip"
+  },
+  {
+   "question": "What was the annual revenue from Lipitor?",
+   "reason": "business"
+  }
+ ]
+}
