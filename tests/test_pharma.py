@@ -8,7 +8,7 @@ import pytest
 import mcp_server
 from eval.run import evaluate_search, has_facts
 from pharma.answer import NOT_COVERED, AnswerError, write_answer
-from pharma.search import LABELS_PATH, split_sentences
+from pharma.search import LABELS_PATH, related_terms, split_sentences, without_repeats
 from scripts.download_labels import choose, simplify
 
 
@@ -52,6 +52,16 @@ def test_search_finds_the_right_section(labels, question, section):
 def test_two_drugs_both_get_passages(labels):
     found = labels.search("Can I take examplol and testarin together?")
     assert {p.drug for p in found} == {"examplol", "testarin"}
+
+
+def test_everyday_words_match_label_wording(labels):
+    assert related_terms("can it damage my kidneys?", [])[0] == "renal"
+    assert "nsaid" in related_terms("safe with this?", ["ibuprofen"])
+
+
+def test_repeated_subsections_are_removed():
+    sections = {"Pregnancy": "Avoid.", "Use in specific populations": "8 Uses. Avoid. End."}
+    assert "Avoid." not in without_repeats(sections)["Use in specific populations"]
 
 
 def test_unknown_drug_returns_nothing(labels):
@@ -140,7 +150,8 @@ needs_data = pytest.mark.skipif(not LABELS_PATH.exists(), reason="labels not dow
 @needs_data
 def test_search_quality_does_not_drop():
     questions = json.loads((LABELS_PATH.parent.parent / "eval/questions.json").read_text())
-    assert evaluate_search(questions["answerable"])["right_section_in_top_6"] >= 0.9
+    for group in questions["answerable"].values():
+        assert evaluate_search(group)["expected_fact_in_top_6"] >= 0.9
 
 
 @needs_data

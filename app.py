@@ -161,7 +161,8 @@ if question:
                 st.markdown(plain(passage.text))
                 label = search.labels[passage.drug]
                 st.caption(
-                    f"{plain(label['manufacturer'])} · label dated {label['effective_date']} · "
+                    f"{plain(label['brand_name'])}, {plain(label['manufacturer'])} · "
+                    f"label dated {label['effective_date']} · "
                     f"[Full label on DailyMed]({passage.url})"
                 )
 

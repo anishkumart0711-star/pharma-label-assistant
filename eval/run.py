@@ -76,7 +76,7 @@ def judge(client: anthropic.Anthropic, answer: str, passages: list[Passage]) -> 
 def evaluate_answers(data: dict) -> dict:
     client, search = anthropic.Anthropic(), get_search()
     rows = []
-    for q in data["answerable"]:
+    for q in [q for group in data["answerable"].values() for q in group]:
         passages = search.search(q["question"])
         answer = write_answer(q["question"], passages, client=client)
         rows.append(
@@ -119,7 +119,10 @@ def main() -> None:
     data = json.loads((ROOT / "eval" / "questions.json").read_text())
     path = ROOT / "reports" / "evaluation.json"
     report = json.loads(path.read_text()) if path.exists() else {}
-    report["search"] = {"date": date.today().isoformat(), **evaluate_search(data["answerable"])}
+    report["search"] = {
+        "date": date.today().isoformat(),
+        **{name: evaluate_search(group) for name, group in data["answerable"].items()},
+    }
     print(json.dumps(report["search"], indent=2))
     if args.answers:
         report["answers"] = {"date": date.today().isoformat(), **evaluate_answers(data)}

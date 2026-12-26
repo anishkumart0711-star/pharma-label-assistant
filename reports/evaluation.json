@@ -1,0 +1,29 @@
+{
+  "search": {
+    "date": "2026-12-26",
+    "direct": {
+      "questions": 32,
+      "right_section_in_top_1": 1.0,
+      "right_section_in_top_3": 1.0,
+      "right_section_in_top_6": 1.0,
+      "expected_fact_in_top_6": 1.0,
+      "failures": []
+    },
+    "everyday": {
+      "questions": 25,
+      "right_section_in_top_1": 0.88,
+      "right_section_in_top_3": 0.96,
+      "right_section_in_top_6": 1.0,
+      "expected_fact_in_top_6": 1.0,
+      "failures": []
+    },
+    "held_out": {
+      "questions": 25,
+      "right_section_in_top_1": 0.8,
+      "right_section_in_top_3": 0.96,
+      "right_section_in_top_6": 1.0,
+      "expected_fact_in_top_6": 1.0,
+      "failures": []
+    }
+  }
+}

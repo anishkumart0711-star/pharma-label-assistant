@@ -12,8 +12,12 @@ from pathlib import Path
 
 import snowballstemmer
 
+from pharma.vocabulary import CLASSES, EVERYDAY
+
 LABELS_PATH = Path(__file__).resolve().parent.parent / "data" / "labels.json"
 PASSAGE_WORDS = 130
+SECTION_BONUS = 4.0  # for the section the question points to
+RELATED_WEIGHT = 0.6  # for label wording the person didn't type
 _stem = snowballstemmer.stemmer("english").stemWord
 
 STOPWORDS = frozenset(
@@ -32,7 +36,7 @@ INTENTS: list[tuple[str, list[str]]] = [
     ),
     (r"black box|boxed", ["Boxed warning"]),
     (r"overdos\w*|too much|too many", ["Overdosage", "Keep out of reach of children"]),
-    (r"pregnan\w*", ["Pregnancy", "Pregnancy or breastfeeding"]),
+    (r"pregnan\w*|unborn|expecting", ["Pregnancy", "Pregnancy or breastfeeding"]),
     (
         r"breast\s?-?feed\w*|nursing|lactat\w*",
         ["Lactation", "Nursing mothers", "Pregnancy or breastfeeding"],
@@ -87,9 +91,27 @@ def split_sentences(text: str) -> list[str]:
     return sentences
 
 
+def without_repeats(sections: dict[str, str]) -> dict[str, str]:
+    """openFDA repeats subsections such as Pregnancy inside their parent section."""
+    result = dict(sections)
+    parent = "Use in specific populations"
+    if parent in result:
+        for name, text in sections.items():
+            if name != parent:
+                result[parent] = result[parent].replace(text, " ")
+    return result
+
+
+def related_terms(question: str, other_drugs: list[str]) -> list[str]:
+    """Label wording for everyday words, and the classes of the other drugs named."""
+    extra = [terms for rule, terms in EVERYDAY.items() if re.search(rf"\b({rule})\b", question)]
+    extra += [name for name, drugs in CLASSES.items() if set(drugs) & set(other_drugs)]
+    return tokenize(" ".join(extra))
+
+
 def make_passages(label: dict) -> list[Passage]:
     passages = []
-    for section, text in label["sections"].items():
+    for section, text in without_repeats(label["sections"]).items():
         group: list[str] = []
         for sentence in [*split_sentences(text), None]:
             size = sum(len(s.split()) for s in group)
@@ -145,14 +167,14 @@ class LabelSearch:
         ]
         return list(dict.fromkeys(drug for _, drug in sorted(found)))
 
-    def _score(self, i: int, terms: list[str], wanted: set[str]) -> float:
+    def _score(self, i: int, terms: dict[str, float], wanted: set[str]) -> float:
         length = self.k1 * (1 - self.b + self.b * self.lengths[i] / self.average)
         score = sum(
-            self.idf.get(t, 0) * n * (self.k1 + 1) / (n + length)
-            for t in terms
+            weight * self.idf.get(t, 0) * n * (self.k1 + 1) / (n + length)
+            for t, weight in terms.items()
             if (n := self.counts[i][t])
         )
-        return score + 4.0 if self.passages[i].section in wanted else score
+        return score + SECTION_BONUS if self.passages[i].section in wanted else score
 
     def search(self, question: str, k: int = 6) -> list[Passage]:
         """Best passages. Places are shared equally when several drugs are named."""
@@ -167,8 +189,10 @@ class LabelSearch:
         others = [t for t in tokenize(question) if t not in names]
         results: list[Passage] = []
         for drug in drugs:
-            # Another drug's name is a useful search word inside this label.
-            terms = others + [t for d in drugs if d != drug for t in tokenize(d)]
+            # Another drug's name or class is a useful search word inside this label.
+            rest = [d for d in drugs if d != drug]
+            terms = dict.fromkeys(related_terms(lowered, rest), RELATED_WEIGHT)
+            terms |= dict.fromkeys(others + [t for d in rest for t in tokenize(d)], 1.0)
             ranked = sorted(
                 ((self._score(i, terms, wanted), -i) for i in self.by_drug[drug]), reverse=True
             )

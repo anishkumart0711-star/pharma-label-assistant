@@ -6,14 +6,17 @@ Drug labels are long and hard to search. This project finds the passages that ma
 
 > **Not medical advice.** This is a portfolio demo based on US labels. Ask a doctor or pharmacist about your own treatment.
 
+![Search results for warfarin and ibuprofen](docs/search-mode.png)
+
 ## Status
 
 | Part | State |
 |---|---|
-| Label downloader, search, app, MCP server | Built and tested with invented medicines |
-| Real FDA label data (60 medicines planned) | Not added yet |
+| Label downloader, search, app, MCP server | Working |
+| Real FDA label data | 60 medicines, downloaded 26 December 2026 |
+| Search quality | Measured, see below |
 | Written answers through the Claude API | Built and tested with simulated replies, not yet run live |
-| Quality scores | Not measured yet |
+| Answer quality | Not measured yet |
 
 ## How it works
 
@@ -33,7 +36,7 @@ Main decisions:
 
 - **Only the named medicine is searched.** A passage about another drug could be dangerously wrong, so the question has to name a medicine that is covered. Common brand names work too.
 - **Combination products are dropped.** An openFDA search for "metformin" also returns sitagliptin with metformin, whose warnings would be wrong for metformin alone.
-- **Keyword ranking instead of embeddings.** Labels use fixed terms and section names. BM25 with section hints is free, fast and easy to explain. The evaluation will show whether embeddings are worth adding.
+- **Keyword ranking instead of embeddings.** Labels use fixed terms and section names. BM25 with section hints is free, fast and easy to explain. A small table links everyday words to label wording, such as "lungs" to "pulmonary". Embeddings might handle unexpected wording better and would be the next thing to compare.
 - **No source, no answer.** Claude sees only the passages found and must say when they don't cover the question. An answer without a source isn't shown.
 - **Costs are capped.** There is one API call per question, with limits per visit and per day, and repeated questions reuse the saved answer.
 
@@ -43,8 +46,13 @@ Use Python 3.13.
 
 ```bash
 pip install -r requirements.txt
-python scripts/download_labels.py    # downloads the labels, no key needed
 streamlit run app.py
+```
+
+The labels are already in `data/labels.json`. To download the latest versions (no key needed):
+
+```bash
+python scripts/download_labels.py
 ```
 
 This starts search mode. For written answers, add an [Anthropic API key](https://platform.claude.com) as an environment variable or in `.streamlit/secrets.toml`, which Git ignores:
@@ -72,7 +80,23 @@ Answers use Claude Haiku 5.5. Set the environment variable `CLAUDE_MODEL` to use
 
 ## Evaluation
 
-`eval/questions.json` has 32 questions that labels should answer and 8 that they shouldn't, such as prices and opinions.
+### Search results
+
+Each question has an expected fact, and the score shows how often that fact is in the six passages found.
+
+| Question set | Questions | First version | Current version |
+|---|---|---|---|
+| Direct, such as "side effects of metformin" | 32 | 100% | 100% |
+| Everyday wording, used to improve the search | 25 | 84% | 100% |
+| **Held out, written after the improvement** | 25 | 84% | **96%** |
+
+The direct questions made the first version look perfect. Everyday wording showed the real weakness: people say "lungs" where labels say "pulmonary".
+
+The held-out 96% is the fairest number. Its one miss, a question about an "unborn baby", was then fixed, so running the evaluation now shows 100% for that set too. I wrote all the questions for this project, so real users will probably find more gaps.
+
+### Answer quality
+
+`eval/questions.json` also has 8 questions that labels shouldn't answer, such as prices and opinions. These checks need an API key and haven't been run yet.
 
 ```bash
 python -m eval.run              # search only, free
@@ -96,6 +120,8 @@ Labels come from the [openFDA drug labeling API](https://open.fda.gov/apis/drug/
 ## Limitations
 
 - **One label per medicine.** Other manufacturers, strengths and forms can have different labels.
+- **Some labels are old.** They date from December 2018 to December 2026, and 13 of the 60 are more than two years old. The app shows each label's date.
+- **Some labels cover one version of a medicine.** The loratadine label, for example, is for a children's product. The app shows the product name.
 - **US labels only.** European product information can differ.
 - **Labels can be out of date.** openFDA says its labels may not match those on products being sold.
 - **Tables lose their layout.** Dose tables become plain text and are harder to read.
@@ -108,6 +134,8 @@ app.py                      Streamlit demo
 mcp_server.py               MCP server
 scripts/download_labels.py  openFDA downloader
 pharma/search.py            Passage splitting and ranking
+pharma/vocabulary.py        Everyday words and drug classes
+data/labels.json            Downloaded labels
 pharma/answer.py            Claude API answers with sources
 eval/                       Question set and scoring
 tests/                      Automated tests

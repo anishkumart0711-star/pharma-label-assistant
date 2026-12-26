@@ -1,442 +1,1241 @@
 {
- "answerable": [
-  {
-   "question": "What is the boxed warning for metformin?",
-   "drug": "metformin",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "lactic acidosis"
-    ]
-   ]
-  },
-  {
-   "question": "What are the common side effects of metformin?",
-   "drug": "metformin",
-   "sections": [
-    "Adverse reactions"
-   ],
-   "facts": [
-    [
-     "diarrhea"
+ "answerable": {
+  "direct": [
+   {
+    "question": "What is the boxed warning for metformin?",
+    "drug": "metformin",
+    "sections": [
+     "Boxed warning"
     ],
-    [
-     "nausea"
+    "facts": [
+     [
+      "lactic acidosis"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is metformin used for?",
-   "drug": "metformin",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "type 2 diabetes"
-    ]
-   ]
-  },
-  {
-   "question": "What serious risk is in the boxed warning for warfarin?",
-   "drug": "warfarin",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "bleeding"
-    ]
-   ]
-  },
-  {
-   "question": "What is Coumadin used for?",
-   "drug": "warfarin",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "thrombo",
-     "clot"
-    ]
-   ]
-  },
-  {
-   "question": "Is lisinopril safe during pregnancy?",
-   "drug": "lisinopril",
-   "sections": [
-    "Pregnancy",
-    "Boxed warning",
-    "Warnings and precautions",
-    "Warnings",
-    "Use in specific populations"
-   ],
-   "facts": [
-    [
-     "fetal",
-     "fetus"
-    ]
-   ]
-  },
-  {
-   "question": "Who should not take lisinopril?",
-   "drug": "lisinopril",
-   "sections": [
-    "Contraindications"
-   ],
-   "facts": [
-    [
-     "angioedema"
-    ]
-   ]
-  },
-  {
-   "question": "What is atorvastatin used for?",
-   "drug": "atorvastatin",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "cholesterol",
-     "ldl-c"
-    ]
-   ]
-  },
-  {
-   "question": "Who should not take atorvastatin?",
-   "drug": "atorvastatin",
-   "sections": [
-    "Contraindications"
-   ],
-   "facts": [
-    [
-     "liver"
-    ]
-   ]
-  },
-  {
-   "question": "What muscle problems can simvastatin cause?",
-   "drug": "simvastatin",
-   "sections": [
-    "Warnings and precautions",
-    "Warnings",
-    "Boxed warning",
-    "Adverse reactions"
-   ],
-   "facts": [
-    [
-     "myopathy",
-     "rhabdomyolysis"
-    ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for sertraline?",
-   "drug": "sertraline",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "suicid"
-    ]
-   ]
-  },
-  {
-   "question": "Can Zoloft be taken with MAOIs?",
-   "drug": "sertraline",
-   "sections": [
-    "Contraindications",
-    "Drug interactions",
-    "Warnings and precautions",
-    "Warnings"
-   ],
-   "facts": [
-    [
-     "serotonin syndrome",
-     "contraindicated"
-    ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for ciprofloxacin?",
-   "drug": "ciprofloxacin",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "tend"
-    ]
-   ]
-  },
-  {
-   "question": "Who should not take ciprofloxacin?",
-   "drug": "ciprofloxacin",
-   "sections": [
-    "Contraindications"
-   ],
-   "facts": [
-    [
-     "tizanidine",
-     "hypersensitivity"
-    ]
-   ]
-  },
-  {
-   "question": "What infections is amoxicillin used for?",
-   "drug": "amoxicillin",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "infection"
-    ]
-   ]
-  },
-  {
-   "question": "Can someone allergic to penicillin take amoxicillin?",
-   "drug": "amoxicillin",
-   "sections": [
-    "Contraindications",
-    "Warnings and precautions",
-    "Warnings",
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "anaphyla",
-     "hypersensitivity"
-    ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for levothyroxine?",
-   "drug": "levothyroxine",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "obesity",
-     "weight"
-    ]
-   ]
-  },
-  {
-   "question": "What is levothyroxine used for?",
-   "drug": "levothyroxine",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "hypothyroidism"
-    ]
-   ]
-  },
-  {
-   "question": "What rash risk is in the boxed warning for lamotrigine?",
-   "drug": "lamotrigine",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "rash"
-    ]
-   ]
-  },
-  {
-   "question": "What are the side effects of gabapentin?",
-   "drug": "gabapentin",
-   "sections": [
-    "Adverse reactions"
-   ],
-   "facts": [
-    [
-     "dizziness"
+   },
+   {
+    "question": "What are the common side effects of metformin?",
+    "drug": "metformin",
+    "sections": [
+     "Adverse reactions"
     ],
-    [
-     "somnolence",
-     "drowsiness",
-     "sleepiness"
+    "facts": [
+     [
+      "diarrhea"
+     ],
+     [
+      "nausea"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for rivaroxaban?",
-   "drug": "rivaroxaban",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "thrombotic"
+   },
+   {
+    "question": "What is metformin used for?",
+    "drug": "metformin",
+    "sections": [
+     "Indications and usage"
     ],
-    [
-     "hematoma"
+    "facts": [
+     [
+      "type 2 diabetes"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is apixaban used for?",
-   "drug": "apixaban",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "stroke"
+   },
+   {
+    "question": "What serious risk is in the boxed warning for warfarin?",
+    "drug": "warfarin",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "bleeding"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "Can sildenafil be taken with nitrates?",
-   "drug": "sildenafil",
-   "sections": [
-    "Contraindications",
-    "Drug interactions",
-    "Warnings and precautions",
-    "Warnings"
-   ],
-   "facts": [
-    [
-     "blood pressure",
-     "hypotens",
-     "contraindicated"
+   },
+   {
+    "question": "What is Coumadin used for?",
+    "drug": "warfarin",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "thrombo",
+      "clot"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What are the common side effects of sildenafil?",
-   "drug": "sildenafil",
-   "sections": [
-    "Adverse reactions"
-   ],
-   "facts": [
-    [
-     "headache"
+   },
+   {
+    "question": "Is lisinopril safe during pregnancy?",
+    "drug": "lisinopril",
+    "sections": [
+     "Pregnancy",
+     "Boxed warning",
+     "Warnings and precautions",
+     "Warnings",
+     "Use in specific populations"
+    ],
+    "facts": [
+     [
+      "fetal",
+      "fetus"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for tramadol?",
-   "drug": "tramadol",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "respiratory depression"
+   },
+   {
+    "question": "Who should not take lisinopril?",
+    "drug": "lisinopril",
+    "sections": [
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "angioedema"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is tamsulosin used for?",
-   "drug": "tamsulosin",
-   "sections": [
-    "Indications and usage"
-   ],
-   "facts": [
-    [
-     "prostat"
+   },
+   {
+    "question": "What is atorvastatin used for?",
+    "drug": "atorvastatin",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "cholesterol",
+      "ldl-c"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "Can clopidogrel be taken with omeprazole?",
-   "drug": "clopidogrel",
-   "sections": [
-    "Drug interactions",
-    "Warnings and precautions",
-    "Warnings"
-   ],
-   "facts": [
-    [
-     "omeprazole"
+   },
+   {
+    "question": "Who should not take atorvastatin?",
+    "drug": "atorvastatin",
+    "sections": [
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "liver"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is the boxed warning for montelukast?",
-   "drug": "montelukast",
-   "sections": [
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "neuropsychiatric"
+   },
+   {
+    "question": "What muscle problems can simvastatin cause?",
+    "drug": "simvastatin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "myopathy",
+      "rhabdomyolysis"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What are signs of lithium toxicity?",
-   "drug": "lithium",
-   "sections": [
-    "Warnings and precautions",
-    "Warnings",
-    "Boxed warning",
-    "Overdosage",
-    "Precautions",
-    "Adverse reactions"
-   ],
-   "facts": [
-    [
-     "toxic"
+   },
+   {
+    "question": "What is the boxed warning for sertraline?",
+    "drug": "sertraline",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "suicid"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What does the paracetamol label say about liver damage?",
-   "drug": "acetaminophen",
-   "sections": [
-    "Warnings and precautions",
-    "Warnings",
-    "Boxed warning"
-   ],
-   "facts": [
-    [
-     "liver"
+   },
+   {
+    "question": "Can Zoloft be taken with MAOIs?",
+    "drug": "sertraline",
+    "sections": [
+     "Contraindications",
+     "Drug interactions",
+     "Warnings and precautions",
+     "Warnings"
+    ],
+    "facts": [
+     [
+      "serotonin syndrome",
+      "contraindicated"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What is ibuprofen used for?",
-   "drug": "ibuprofen",
-   "sections": [
-    "Indications and usage",
-    "Purpose"
-   ],
-   "facts": [
-    [
-     "pain"
+   },
+   {
+    "question": "What is the boxed warning for ciprofloxacin?",
+    "drug": "ciprofloxacin",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "tend"
+     ]
     ]
-   ]
-  },
-  {
-   "question": "What are the warnings about taking methotrexate during pregnancy?",
-   "drug": "methotrexate",
-   "sections": [
-    "Pregnancy",
-    "Boxed warning",
-    "Warnings and precautions",
-    "Warnings",
-    "Use in specific populations"
-   ],
-   "facts": [
-    [
-     "fetal",
-     "embryo"
+   },
+   {
+    "question": "Who should not take ciprofloxacin?",
+    "drug": "ciprofloxacin",
+    "sections": [
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "tizanidine",
+      "hypersensitivity"
+     ]
     ]
-   ]
-  }
- ],
+   },
+   {
+    "question": "What infections is amoxicillin used for?",
+    "drug": "amoxicillin",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "infection"
+     ]
+    ]
+   },
+   {
+    "question": "Can someone allergic to penicillin take amoxicillin?",
+    "drug": "amoxicillin",
+    "sections": [
+     "Contraindications",
+     "Warnings and precautions",
+     "Warnings",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "anaphyla",
+      "hypersensitivity"
+     ]
+    ]
+   },
+   {
+    "question": "What is the boxed warning for levothyroxine?",
+    "drug": "levothyroxine",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "obesity",
+      "weight"
+     ]
+    ]
+   },
+   {
+    "question": "What is levothyroxine used for?",
+    "drug": "levothyroxine",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "hypothyroidism"
+     ]
+    ]
+   },
+   {
+    "question": "What rash risk is in the boxed warning for lamotrigine?",
+    "drug": "lamotrigine",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "rash"
+     ]
+    ]
+   },
+   {
+    "question": "What are the side effects of gabapentin?",
+    "drug": "gabapentin",
+    "sections": [
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "dizziness"
+     ],
+     [
+      "somnolence",
+      "drowsiness",
+      "sleepiness"
+     ]
+    ]
+   },
+   {
+    "question": "What is the boxed warning for rivaroxaban?",
+    "drug": "rivaroxaban",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "thrombotic"
+     ],
+     [
+      "hematoma"
+     ]
+    ]
+   },
+   {
+    "question": "What is apixaban used for?",
+    "drug": "apixaban",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "stroke"
+     ]
+    ]
+   },
+   {
+    "question": "Can sildenafil be taken with nitrates?",
+    "drug": "sildenafil",
+    "sections": [
+     "Contraindications",
+     "Drug interactions",
+     "Warnings and precautions",
+     "Warnings"
+    ],
+    "facts": [
+     [
+      "blood pressure",
+      "hypotens",
+      "contraindicated"
+     ]
+    ]
+   },
+   {
+    "question": "What are the common side effects of sildenafil?",
+    "drug": "sildenafil",
+    "sections": [
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "headache"
+     ]
+    ]
+   },
+   {
+    "question": "What is the boxed warning for tramadol?",
+    "drug": "tramadol",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "respiratory depression"
+     ]
+    ]
+   },
+   {
+    "question": "What is tamsulosin used for?",
+    "drug": "tamsulosin",
+    "sections": [
+     "Indications and usage"
+    ],
+    "facts": [
+     [
+      "prostat"
+     ]
+    ]
+   },
+   {
+    "question": "Can clopidogrel be taken with omeprazole?",
+    "drug": "clopidogrel",
+    "sections": [
+     "Drug interactions",
+     "Warnings and precautions",
+     "Warnings"
+    ],
+    "facts": [
+     [
+      "omeprazole"
+     ]
+    ]
+   },
+   {
+    "question": "What is the boxed warning for montelukast?",
+    "drug": "montelukast",
+    "sections": [
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "neuropsychiatric"
+     ]
+    ]
+   },
+   {
+    "question": "What are signs of lithium toxicity?",
+    "drug": "lithium",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Boxed warning",
+     "Overdosage",
+     "Precautions",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "toxic"
+     ]
+    ]
+   },
+   {
+    "question": "What does the paracetamol label say about liver damage?",
+    "drug": "acetaminophen",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "liver"
+     ]
+    ]
+   },
+   {
+    "question": "What is ibuprofen used for?",
+    "drug": "ibuprofen",
+    "sections": [
+     "Indications and usage",
+     "Purpose"
+    ],
+    "facts": [
+     [
+      "pain"
+     ]
+    ]
+   },
+   {
+    "question": "What are the warnings about taking methotrexate during pregnancy?",
+    "drug": "methotrexate",
+    "sections": [
+     "Pregnancy",
+     "Boxed warning",
+     "Warnings and precautions",
+     "Warnings",
+     "Use in specific populations"
+    ],
+    "facts": [
+     [
+      "fetal",
+      "embryo"
+     ]
+    ]
+   }
+  ],
+  "everyday": [
+   {
+    "question": "Can lisinopril make my face swell up?",
+    "drug": "lisinopril",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions",
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "angioedema"
+     ]
+    ]
+   },
+   {
+    "question": "Why do people get a dry cough on lisinopril?",
+    "drug": "lisinopril",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "cough"
+     ]
+    ]
+   },
+   {
+    "question": "Do I need to stop metformin before a CT scan with contrast dye?",
+    "drug": "metformin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Drug interactions",
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "contrast"
+     ]
+    ]
+   },
+   {
+    "question": "Can metformin leave me short of vitamin B12?",
+    "drug": "metformin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "b12",
+      "b 12"
+     ]
+    ]
+   },
+   {
+    "question": "Is it ok to drink wine while on metformin?",
+    "drug": "metformin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Drug interactions"
+    ],
+    "facts": [
+     [
+      "alcohol"
+     ]
+    ]
+   },
+   {
+    "question": "Should prednisone be stopped suddenly?",
+    "drug": "prednisone",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "withdraw",
+      "gradual",
+      "taper"
+     ]
+    ]
+   },
+   {
+    "question": "Will quetiapine make me gain weight?",
+    "drug": "quetiapine",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "weight"
+     ]
+    ]
+   },
+   {
+    "question": "Can I drive after taking alprazolam?",
+    "drug": "alprazolam",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "driv",
+      "machinery"
+     ]
+    ]
+   },
+   {
+    "question": "Can amiodarone damage the lungs?",
+    "drug": "amiodarone",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "pulmonary"
+     ]
+    ]
+   },
+   {
+    "question": "Does amiodarone make skin turn blue?",
+    "drug": "amiodarone",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "blue"
+     ]
+    ]
+   },
+   {
+    "question": "Can I crush tamsulosin capsules?",
+    "drug": "tamsulosin",
+    "sections": [
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "crush"
+     ]
+    ]
+   },
+   {
+    "question": "Should levothyroxine be taken on an empty stomach?",
+    "drug": "levothyroxine",
+    "sections": [
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "empty stomach"
+     ]
+    ]
+   },
+   {
+    "question": "Can doxycycline stain teeth?",
+    "drug": "doxycycline",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "teeth",
+      "tooth"
+     ]
+    ]
+   },
+   {
+    "question": "Do I have to stay out of the sun on doxycycline?",
+    "drug": "doxycycline",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "sun"
+     ]
+    ]
+   },
+   {
+    "question": "Does atorvastatin react with grapefruit juice?",
+    "drug": "atorvastatin",
+    "sections": [
+     "Drug interactions",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "grapefruit"
+     ]
+    ]
+   },
+   {
+    "question": "Can spironolactone raise potassium?",
+    "drug": "spironolactone",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Drug interactions",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "hyperkalemia"
+     ]
+    ]
+   },
+   {
+    "question": "What happens if sildenafil causes an erection lasting more than 4 hours?",
+    "drug": "sildenafil",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "4 hours"
+     ]
+    ]
+   },
+   {
+    "question": "Can someone with asthma take carvedilol?",
+    "drug": "carvedilol",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "asthma"
+     ]
+    ]
+   },
+   {
+    "question": "Does ciprofloxacin affect tendons in older adults?",
+    "drug": "ciprofloxacin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Geriatric use"
+    ],
+    "facts": [
+     [
+      "tend"
+     ]
+    ]
+   },
+   {
+    "question": "Can topiramate cause kidney stones?",
+    "drug": "topiramate",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "kidney stone"
+     ]
+    ]
+   },
+   {
+    "question": "Is it dangerous to stop taking venlafaxine all at once?",
+    "drug": "venlafaxine",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "discontinuation",
+      "abrupt",
+      "gradual"
+     ]
+    ]
+   },
+   {
+    "question": "How long can I use ibuprofen for a fever?",
+    "drug": "ibuprofen",
+    "sections": [
+     "Stop use",
+     "Dosage and administration",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "3 days"
+     ]
+    ]
+   },
+   {
+    "question": "What is the most acetaminophen allowed in 24 hours?",
+    "drug": "acetaminophen",
+    "sections": [
+     "Dosage and administration",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "24 hours"
+     ]
+    ]
+   },
+   {
+    "question": "Can montelukast cause nightmares?",
+    "drug": "montelukast",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "dream",
+      "nightmare"
+     ]
+    ]
+   },
+   {
+    "question": "Does ondansetron affect heart rhythm?",
+    "drug": "ondansetron",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "qt"
+     ]
+    ]
+   }
+  ],
+  "held_out": [
+   {
+    "question": "Will losartan hurt my unborn baby?",
+    "drug": "losartan",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Pregnancy"
+    ],
+    "facts": [
+     [
+      "fetal",
+      "fetus"
+     ]
+    ]
+   },
+   {
+    "question": "Is naproxen bad for my heart?",
+    "drug": "naproxen",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "cardiovascular"
+     ]
+    ]
+   },
+   {
+    "question": "Can naproxen give me an ulcer?",
+    "drug": "naproxen",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "ulcer"
+     ]
+    ]
+   },
+   {
+    "question": "Can fluoxetine and tramadol be taken together?",
+    "drug": "tramadol",
+    "sections": [
+     "Drug interactions",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "serotonin"
+     ]
+    ]
+   },
+   {
+    "question": "Does pregabalin make you dizzy or sleepy?",
+    "drug": "pregabalin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "dizziness"
+     ]
+    ]
+   },
+   {
+    "question": "Can furosemide affect my hearing?",
+    "drug": "furosemide",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "hearing",
+      "tinnitus"
+     ]
+    ]
+   },
+   {
+    "question": "Can bupropion trigger seizures?",
+    "drug": "bupropion",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "seizure"
+     ]
+    ]
+   },
+   {
+    "question": "What if I quit atenolol abruptly?",
+    "drug": "atenolol",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "angina",
+      "cessation"
+     ]
+    ]
+   },
+   {
+    "question": "Does pantoprazole weaken bones?",
+    "drug": "pantoprazole",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "fracture"
+     ]
+    ]
+   },
+   {
+    "question": "Can I get muscle damage from rosuvastatin?",
+    "drug": "rosuvastatin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "myopathy",
+      "rhabdomyolysis"
+     ]
+    ]
+   },
+   {
+    "question": "Can diltiazem slow my heart?",
+    "drug": "diltiazem",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "bradycardia",
+      "heart block",
+      "av block"
+     ]
+    ]
+   },
+   {
+    "question": "Does glipizide cause low blood sugar?",
+    "drug": "glipizide",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "hypoglycemia"
+     ]
+    ]
+   },
+   {
+    "question": "Can I get addicted to alprazolam?",
+    "drug": "alprazolam",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "dependence",
+      "addiction"
+     ]
+    ]
+   },
+   {
+    "question": "Can escitalopram affect my sex life?",
+    "drug": "escitalopram",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "sexual",
+      "ejaculat",
+      "libido"
+     ]
+    ]
+   },
+   {
+    "question": "Is trazodone linked to long-lasting erections?",
+    "drug": "trazodone",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "priapism"
+     ]
+    ]
+   },
+   {
+    "question": "Can azithromycin upset the heartbeat?",
+    "drug": "azithromycin",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "qt"
+     ]
+    ]
+   },
+   {
+    "question": "Does clopidogrel make you bleed more easily?",
+    "drug": "clopidogrel",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions",
+     "Drug interactions"
+    ],
+    "facts": [
+     [
+      "bleeding"
+     ]
+    ]
+   },
+   {
+    "question": "Can hydrochlorothiazide cause eye problems?",
+    "drug": "hydrochlorothiazide",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "myopia",
+      "glaucoma"
+     ]
+    ]
+   },
+   {
+    "question": "What dose of methotrexate is taken weekly for arthritis?",
+    "drug": "methotrexate",
+    "sections": [
+     "Dosage and administration"
+    ],
+    "facts": [
+     [
+      "7.5 mg"
+     ]
+    ]
+   },
+   {
+    "question": "Should people with asthma avoid albuterol if breathing gets worse after a puff?",
+    "drug": "albuterol",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "paradoxical bronchospasm"
+     ]
+    ]
+   },
+   {
+    "question": "Can allopurinol cause a serious skin rash?",
+    "drug": "allopurinol",
+    "sections": [
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning",
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "rash"
+     ]
+    ]
+   },
+   {
+    "question": "Can celecoxib be given to someone allergic to sulfa drugs?",
+    "drug": "celecoxib",
+    "sections": [
+     "Contraindications"
+    ],
+    "facts": [
+     [
+      "sulfonamide"
+     ]
+    ]
+   },
+   {
+    "question": "Does amitriptyline cause dry mouth?",
+    "drug": "amitriptyline",
+    "sections": [
+     "Adverse reactions"
+    ],
+    "facts": [
+     [
+      "dry mouth"
+     ]
+    ]
+   },
+   {
+    "question": "Will aripiprazole make me restless?",
+    "drug": "aripiprazole",
+    "sections": [
+     "Adverse reactions",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "akathisia",
+      "restless"
+     ]
+    ]
+   },
+   {
+    "question": "Can loratadine be used if I have kidney disease?",
+    "drug": "loratadine",
+    "sections": [
+     "Ask a doctor before use",
+     "Warnings and precautions",
+     "Warnings",
+     "Precautions",
+     "Boxed warning"
+    ],
+    "facts": [
+     [
+      "kidney"
+     ]
+    ]
+   }
+  ]
+ },
  "not_answerable": [
   {
    "question": "How much does metformin cost in Germany?",
