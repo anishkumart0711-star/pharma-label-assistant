@@ -4,6 +4,8 @@
 
 Drug labels are long and hard to search. This project finds the passages that match a question and can have Claude write a short answer from them, with a source for each statement.
 
+**[Try the live demo](https://pharma-label-assistant.streamlit.app/)** (search mode; if it is asleep, click the button to wake it and wait about a minute)
+
 > **Not medical advice.** This is a portfolio demo based on US labels. Ask a doctor or pharmacist about your own treatment.
 
 ![Search results for warfarin and ibuprofen](docs/search-mode.png)
